@@ -156,39 +156,39 @@ a.logo {
   display: flex;
   justify-content: center;
   flex-direction: column;
-  gap: 24px;
-  padding: 24px 0 32px;
+  gap: clamp(1rem, 0.3rem + 4vw, 1.5rem);
+  padding: clamp(1rem, 0.3rem + 4vw, 1.5rem) 0 clamp(1.5rem, 0.8rem + 4vw, 2rem);
 }
 .headline h1 {
-  font-size: 48px;
+  font-size: clamp(2.75rem, 2.4rem + 2vw, 3rem);
   font-weight: 500;
   line-height: 1.2;
 }
 .headline p {
-  font-size: 18px;
+  font-size: clamp(1rem, 0.825rem + 1vw, 1.125rem);
 }
 .hero-cta {
   display: flex;
   align-items: center;
   justify-content: center;
   flex-direction: column;
-  gap: 12px;
+  gap: clamp(0.625rem, 0.45rem + 1vw, 0.75rem);
 }
 .hero-cta a.order,
 .hero-cta a.chat,
 .cata-cta a, /*ANCHOR TAG TO VIEW FULL CATALOG*/
 .part-cta {
   text-decoration: none;
-  font-size: 16px;
+  font-size: clamp(0.875rem, 0.7rem + 1vw, 1rem);
   font-weight: 500;
   width: 100%;
-  border-radius: 32px;
+  border-radius: clamp(1.75rem, 1.4rem + 2vw, 2rem);
 }
 .order--mod {
   background-color: var(--pry-clr);
   color: var(--sec-clr);
   text-align: center;
-  padding: 16px 32px;
+  padding: clamp(0.813rem, 0.55rem + 1.5vw, 1rem) clamp(1.5rem, 0.8rem + 4vw, 2rem);
 }
 .chat--mod {
   background-color: #f5efe4;
@@ -196,38 +196,38 @@ a.logo {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 5px;
+  gap: clamp(0.188rem, 0.013rem + 1vw, 0.313rem);
   text-align: center;
-  padding: 16px 32px;
+  padding: clamp(0.813rem, 0.55rem + 1.5vw, 1rem) clamp(1.5rem, 0.8rem + 4vw, 2rem);
 }
 .chat--mod i {
-  font-size: 18px;
-  font-weight: 500;
+  font-size: clamp(1rem, 0.825rem + 1vw, 1.125rem);
+  font-weight: 600;
 }
 .chat--mod span {
-  font-size: 16px;
+  font-size: clamp(0.875rem, 0.7rem + 1vw, 1rem);
   font-weight: 500;
 }
 .problem-inner {
-  padding: 96px 24px;
+  padding: clamp(5rem, 3.6rem + 8vw, 6rem) clamp(1rem, 0.3rem + 4vw, 1.5rem);
   background: var(--pry-clr);
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: clamp(1.125rem, 0.6rem + 3vw, 1.5rem);
   text-align: center;
 }
 .problem-inner h2 {
-  font-size: 30px;
+  font-size: clamp(1.5rem, 0.975rem + 3vw, 1.875rem);
   color: var(--sec-clr);
   font-weight: 500;
 }
 .problem-inner p:not(.focus) {
-  font-size: 18px;
+  font-size: clamp(1rem, 0.825rem + 1vw, 1.125rem);
   color: #faf6efcc;
   font-weight: 300;
 }
 .problem-inner p.focus {
-  font-size: 18px;
+  font-size: clamp(1rem, 0.825rem + 1vw, 1.125rem);
   color: var(--tet-txt-clr);
   font-weight: 500;
 }
@@ -238,48 +238,53 @@ a.logo {
 .features-inner {
   display: flex;
   flex-direction: column;
-  gap: 64px;
+  gap: clamp(3rem, 1.6rem + 8vw, 4rem);
 }
 .features-intro {
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: clamp(0.75rem, -0.3rem + 6vw, 1.5rem);
 }
 .features-intro p {
   text-align: center;
-  font-size: 18px;
+  font-size: clamp(1rem, 0.825rem + 1vw, 1.125rem);
 }
 .features-wrapper {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
-  gap: 24px;
-  padding-top: 96px;
-  padding-bottom: 96px;
+  gap: clamp(1.25rem, 0.9rem + 2vw, 1.5rem);
 }
 .features-wrapper .card {
   background-color: var(--sec-clr);
-  padding: 32px;
+  padding: clamp(1.5rem, 0.8rem + 4vw, 2rem);
   border-radius: 16px;
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: clamp(1rem, 0.3rem + 4vw, 1.5rem);
 }
 .features-wrapper .card .icon i {
-  font-size: 28px;
+  font-size: clamp(1.375rem, 0.85rem + 3vw, 1.75rem);
   background-color: #f4c04e33;
-  padding: 14px;
+  padding: clamp(0.875rem, 0.7rem + 1vw, 1rem);
   border-radius: 10px;
+  font-weight: 500;
 }
 .features-wrapper .card .text {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: clamp(0.625rem, 0.45rem + 1vw, 0.75rem);
+}
+.features-wrapper .card .text h3 {
+  font-size: clamp(1.125rem, 0.95rem + 1vw, 1.25rem);
+}
+.features-wrapper .card .text p {
+  font-size: clamp(1rem, 0.825rem + 1vw, 1.125rem);
 }
 
 .catalog-inner {
   display: flex;
   flex-direction: column;
-  gap: 64px;
+  gap: clamp(0.5rem, -4.4rem + 28vw, 4rem);
   padding-bottom: 96px;
 }
 .catalog-inner .catalog-intro {
@@ -297,17 +302,17 @@ a.logo {
   gap: 16px;
 }
 .catalog-inner .catalog-intro .cata-cta p {
-  font-size: 18px;
+  font-size: clamp(1rem, 0.825rem + 1vw, 1.125rem);
 }
 .catalog-inner .catalog-intro .cata-cta a { /* MOD HERE -> 'cata-cta a' */
   background-color: var(--pry-clr);
   color: var(--sec-clr);
-  padding: 12px 24px;
+  padding: clamp(0.625rem, 0.45rem + 1vw, 0.75rem) clamp(1.375rem, 1.2rem + 1vw, 1.5rem);
 }
 .catalog-wrapper {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr));
-  gap: 32px;
+  gap: clamp(1.5rem, 0.8rem + 4vw, 2rem);
 }
 .catalog-wrapper .cata-item {
   display: grid;
